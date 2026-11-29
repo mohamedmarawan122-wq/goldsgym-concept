@@ -19,10 +19,10 @@ a{color:inherit;text-decoration:none}
 .hero-txt{position:relative;z-index:2;grid-column:1;pointer-events:none}
 .hero-txt .btn,.hero-txt a{pointer-events:auto}
 .kick{font-family:Anton;letter-spacing:6px;color:var(--g);font-size:15px;direction:ltr;text-align:right;margin-bottom:12px}
-h1{font-weight:900;font-size:clamp(46px,8.2vw,128px);line-height:.98;display:flex;flex-direction:column}
+h1{font-weight:900;font-size:clamp(40px,5.4vw,88px);line-height:1.12;display:flex;flex-direction:column}
 h1 span{display:block;opacity:0;transform:translateY(60px);animation:up .8s cubic-bezier(.2,.9,.2,1) forwards}
 h1 span:nth-child(2){animation-delay:.12s}h1 span:nth-child(3){animation-delay:.24s}
-.gold{background:linear-gradient(100deg,#b88400,var(--g2),#b88400);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gold{padding-bottom:.12em;background:linear-gradient(100deg,#b88400,var(--g2),#b88400);-webkit-background-clip:text;background-clip:text;color:transparent}
 @keyframes up{to{opacity:1;transform:none}}
 .sub{margin:20px 0 26px;font-size:clamp(16px,1.7vw,21px);max-width:480px;color:#d8d3c4}
 .cta{display:flex;gap:14px;flex-wrap:wrap}
